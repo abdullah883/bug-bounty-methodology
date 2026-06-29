@@ -11,8 +11,9 @@ This is my personal collection of security testing guides built from real huntin
 | [IDOR.md](IDOR.md) | Finding and exploiting insecure direct object references |
 | [XSS.md](XSS.md) | Cross-site scripting — reflected, stored, DOM, and WAF bypass |
 | [SQL_INJECTION.md](SQL_INJECTION.md) | SQL injection from detection to full data extraction |
+| [SSRF.md](SSRF.md) | Server-side request forgery — metadata, internal network, filter bypass |
 
-More coming: SSRF, XXE, Mass Assignment, OAuth2 misconfigurations, Business Logic.
+More coming: XXE, Mass Assignment, OAuth2 misconfigurations, Business Logic.
 
 ---
 
